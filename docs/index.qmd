@@ -9,6 +9,7 @@ authors:
 page-layout: full
 title-block-style: none
 toc: false
+lightbox: auto
 anchor-sections: false
 ---
 
@@ -69,6 +70,54 @@ It ships as a `brand.yml` and a stylesheet: the first gives the colours, the sec
 
 The site you are reading is themed by it.
 
+## See it in each format
+
+The same short page, rendered with plain Quarto and the `pastel` brand.
+HTML takes the brand and the stylesheet, with a light and a dark scheme.
+Reveal.js takes both too, and Typst takes the brand colours.
+
+::: {.panel-tabset}
+
+## HTML
+
+::: {layout-ncol=3}
+
+![Light scheme](assets/gallery/pastel-html-light.png){group="html" fig-alt="A page on toned stone paper with mint links, a blush behind inline code, and a coloured heading for each section." width="1280" height="800" loading="lazy"}
+
+![Dark scheme](assets/gallery/pastel-html-dark.png){group="html" fig-alt="The same page on a dark ground, where the pastel colours carry the text of the headings and links." width="1280" height="800" loading="lazy"}
+
+![Callouts](assets/gallery/pastel-html-callouts.png){group="html" fig-alt="Four callouts, note, tip, caution and important, each tinted with a different pastel stick." width="800" height="398" loading="lazy"}
+
+:::
+
+## Reveal.js
+
+::: {layout-ncol=3}
+
+![Title slide](assets/gallery/pastel-revealjs-title.png){group="revealjs" fig-alt="A title slide on toned stone paper with the deck title, author and date in dark ink." width="1280" height="720" loading="lazy"}
+
+![Links and text](assets/gallery/pastel-revealjs-links.png){group="revealjs" fig-alt="A slide with a heading, a link and inline code on toned stone paper." width="1280" height="720" loading="lazy"}
+
+![Callouts](assets/gallery/pastel-revealjs-callouts.png){group="revealjs" fig-alt="A slide with a blue note callout and a red important callout on toned stone paper." width="1280" height="720" loading="lazy"}
+
+![Code and tables](assets/gallery/pastel-revealjs-code.png){group="revealjs" fig-alt="A slide with an R code block above a table of three palette sticks." width="1280" height="720" loading="lazy"}
+
+:::
+
+## Typst
+
+::: {layout-ncol=3}
+
+![Page 1](assets/gallery/pastel-typst-1.png){group="typst" fig-alt="A Typst page on toned paper with the title, a link and inline code, and four tinted callouts." width="935" height="1210" loading="lazy"}
+
+![Page 2](assets/gallery/pastel-typst-2.png){group="typst" fig-alt="A Typst page on toned paper with a blockquote, a table of four palette sticks and an R code block." width="935" height="1210" loading="lazy"}
+
+![Page 3](assets/gallery/pastel-typst-3.png){group="typst" fig-alt="A Typst page with a warning callout, headings at three levels and a table of the six sticks." width="935" height="1210" loading="lazy"}
+
+:::
+
+:::
+
 ## Quick start
 
 Point the project at the brand, and add the stylesheet to both schemes:
@@ -104,8 +153,10 @@ See the [Reference](reference.qmd) for the palette and its measurements, and the
 
 ## Where it works
 
-HTML output.
-It has no effect on PDF, Typst, or Word.
+HTML output gets the brand and the stylesheet.
+Reveal.js takes both too, but the heading hues are not spent there.
+Typst takes the brand colours, with no stylesheet.
+Word and LaTeX PDF are not affected.
 
 ## Links
 
