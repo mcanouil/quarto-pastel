@@ -1,0 +1,58 @@
+version: 1
+root: ..
+build: _samples
+output: assets/gallery
+base-path: "/quarto-pastel"
+inputs:
+  - _samples
+  - ../_extensions/pastel
+  - _scripts/capture.sh
+  - _scripts/render-samples.sh
+  - _scripts/sync-extension.sh
+shots:
+  - name: pastel-html-light
+    source: _output/pastel.html
+    kind: html
+    viewport: {width: 1280, height: 800}
+  - name: pastel-html-dark
+    source: _output/pastel.html
+    kind: html
+    scheme: dark
+    viewport: {width: 1280, height: 800}
+  - name: pastel-html-callouts
+    source: _output/pastel.html
+    kind: html
+    target: "#callouts"
+    viewport: {width: 1280, height: 800}
+  - name: pastel-revealjs-title
+    source: _output/pastel-revealjs.html
+    kind: revealjs
+    target: "#/title-slide"
+    viewport: {width: 1280, height: 720}
+  - name: pastel-revealjs-links
+    source: _output/pastel-revealjs.html
+    kind: revealjs
+    target: "#/links-and-text"
+    viewport: {width: 1280, height: 720}
+  - name: pastel-revealjs-callouts
+    source: _output/pastel-revealjs.html
+    kind: revealjs
+    target: "#/callouts"
+    viewport: {width: 1280, height: 720}
+  - name: pastel-revealjs-code
+    source: _output/pastel-revealjs.html
+    kind: revealjs
+    target: "#/code"
+    viewport: {width: 1280, height: 720}
+  - name: pastel-typst-1
+    source: _output/pastel-typst.pdf
+    kind: pdf
+    target: "1"
+  - name: pastel-typst-2
+    source: _output/pastel-typst.pdf
+    kind: pdf
+    target: "2"
+  - name: pastel-typst-3
+    source: _output/pastel-typst.pdf
+    kind: pdf
+    target: "3"

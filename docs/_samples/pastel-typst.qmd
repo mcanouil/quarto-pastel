@@ -1,0 +1,8 @@
+---
+title: "Pastel"
+format:
+  typst:
+    output-file: pastel-typst
+---
+
+{{< include _body.qmd >}}
