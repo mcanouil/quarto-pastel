@@ -70,7 +70,7 @@ It ships as a `brand.yml` and a stylesheet: the first gives the colours, the sec
 
 The site you are reading is themed by it.
 
-## See it in each format
+## HTML, slides and Typst
 
 The same short page, rendered with plain Quarto and the `pastel` brand.
 HTML takes the brand and the stylesheet, with a light and a dark scheme.
