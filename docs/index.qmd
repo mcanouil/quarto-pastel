@@ -82,11 +82,11 @@ Reveal.js takes both too, and Typst takes the brand colours.
 
 ::: {layout-ncol=3}
 
-![Light scheme](assets/gallery/pastel-html-light.png){group="html" fig-alt="A page on toned stone paper with mint links, a blush behind inline code, and a coloured heading for each section." width="1280" height="800" loading="lazy"}
+![Light scheme](assets/gallery/pastel-html-light.png){group="html" fig-alt="A page on toned stone paper with a mint title, sky headings, a mint link, inline code on a blush, and four callouts tinted sky, mint, lemon and coral." width="1280" height="730" loading="lazy"}
 
-![Dark scheme](assets/gallery/pastel-html-dark.png){group="html" fig-alt="The same page on a dark ground, where the pastel colours carry the text of the headings and links." width="1280" height="800" loading="lazy"}
+![Dark scheme](assets/gallery/pastel-html-dark.png){group="html" fig-alt="The same page on a dark ground, where the pastels become the ink of the title, headings and link, above four muted callouts." width="1280" height="730" loading="lazy"}
 
-![Callouts](assets/gallery/pastel-html-callouts.png){group="html" fig-alt="Four callouts, note, tip, caution and important, each tinted with a different pastel stick." width="800" height="398" loading="lazy"}
+![Quotes and tables](assets/gallery/pastel-html-tables.png){group="html" fig-alt="A blockquote washed in mint above a table of four palette sticks and their roles, with a lemon header row, mint stripes and each role as inline code on a blush." width="800" height="382" loading="lazy"}
 
 :::
 
@@ -94,13 +94,11 @@ Reveal.js takes both too, and Typst takes the brand colours.
 
 ::: {layout-ncol=3}
 
-![Title slide](assets/gallery/pastel-revealjs-title.png){group="revealjs" fig-alt="A title slide on toned stone paper with the deck title, author and date in dark ink." width="1280" height="720" loading="lazy"}
-
-![Links and text](assets/gallery/pastel-revealjs-links.png){group="revealjs" fig-alt="A slide with a heading, a link and inline code on toned stone paper." width="1280" height="720" loading="lazy"}
+![Links and text](assets/gallery/pastel-revealjs-links.png){group="revealjs" fig-alt="A slide titled Links and text on toned stone paper, with a mint link and blue inline code in one sentence." width="1280" height="720" loading="lazy"}
 
 ![Callouts](assets/gallery/pastel-revealjs-callouts.png){group="revealjs" fig-alt="A slide with a blue note callout and a red important callout on toned stone paper." width="1280" height="720" loading="lazy"}
 
-![Code and tables](assets/gallery/pastel-revealjs-code.png){group="revealjs" fig-alt="A slide with an R code block above a table of three palette sticks." width="1280" height="720" loading="lazy"}
+![Code and tables](assets/gallery/pastel-revealjs-code.png){group="revealjs" fig-alt="A slide with a two-line R code block above a table of three palette sticks and their roles." width="1280" height="720" loading="lazy"}
 
 :::
 
