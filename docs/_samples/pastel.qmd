@@ -1,0 +1,17 @@
+---
+title: "Pastel"
+format:
+  html:
+    output-file: pastel.html
+    theme:
+      light:
+        - brand
+        - _extensions/local/pastel/pastel.scss
+      dark:
+        - brand
+        - _extensions/local/pastel/pastel.scss
+    respect-user-color-scheme: true
+    embed-resources: true
+---
+
+{{< include _body.qmd >}}

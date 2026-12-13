@@ -1,0 +1,37 @@
+---
+title: "Pastel"
+format:
+  revealjs:
+    output-file: pastel-revealjs.html
+    theme:
+      - brand
+      - _extensions/local/pastel/pastel.scss
+    embed-resources: true
+---
+
+## Links and text
+
+A [link](https://quarto.org) is drawn in mint, with `inline code` on a blush.
+
+## Callouts {#callouts}
+
+::: {.callout-note}
+Note takes a sky wash.
+:::
+
+::: {.callout-important}
+Important takes coral.
+:::
+
+## Code and tables {#code}
+
+```r
+x <- seq_len(10)
+mean(x)
+```
+
+| Stick | Role |
+| --- | --- |
+| mint | `primary` |
+| sky | `secondary` |
+| lemon | `tertiary` |

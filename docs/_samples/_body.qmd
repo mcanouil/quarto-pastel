@@ -1,0 +1,74 @@
+A box of soft pastels: six sticks, each greyed back so it reads as chalk.
+
+## Links and text
+
+A [link](https://quarto.org) is drawn in mint, with `inline code` on a blush.
+
+## Callouts
+
+::: {.callout-note}
+Note takes a sky wash.
+:::
+
+::: {.callout-tip}
+Tip takes mint.
+:::
+
+::: {.callout-caution}
+Caution takes lemon.
+:::
+
+::: {.callout-important}
+Important takes coral.
+:::
+
+{{< pagebreak >}}
+
+## Quotes and tables
+
+> A blockquote is washed in mint with a solid left edge.
+
+| Stick | Role |
+| --- | --- |
+| mint | `primary` |
+| sky | `secondary` |
+| lemon | `tertiary` |
+| sage | `success` |
+
+: Four of the six sticks. {.striped .hover}
+
+## Code
+
+```r
+x <- seq_len(10)
+mean(x)
+```
+
+{{< pagebreak >}}
+
+## The one rule
+
+::: {.callout-warning}
+A pastel on light paper measures between 1.20 and 1.65, so every coloured fill is a tint and every piece of text uses a deep mix instead.
+:::
+
+### Headings take the hues in turn
+
+Mint, sky and peach, then back to mint.
+
+#### Deeper levels
+
+Fourth-level headings keep the ink colour.
+
+## Palette
+
+| Stick | Pastel | Deep | Chalk |
+| --- | --- | --- | --- |
+| mint | `#A9DCC9` | `#1C7059` | `#9FD9C4` |
+| sky | `#A6C9E2` | `#1D6790` | `#9CC6E2` |
+| lemon | `#EFDDA0` | `#77620F` | `#E7D598` |
+| coral | `#EDAFA8` | `#A04238` | `#EBA9A1` |
+| peach | `#EFC6A3` | `#8E5720` | `#EAC09B` |
+| sage | `#C3D3A8` | `#566B2E` | `#BCCEA0` |
+
+: The six sticks. {.striped .hover}
